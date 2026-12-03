@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="FindBookDo is part of the Fibodo digital service ecosystem, connecting people and organisations with fitness, health and wellbeing activities.">
+  <meta name="robots" content="index,follow">
+  <title>FindBookDo | Health, Fitness & Wellbeing Technology by Fibodo</title>
+  <style>
+    :root{color-scheme:light;--ink:#111827;--muted:#566477;--blue:#2563eb;--line:#e6eaf0;--bg:#fff;--soft:#f6f8fb}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--blue);outline-offset:5px;border-radius:3px}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    header{height:90px;border-bottom:1px solid var(--line)}header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:inline-flex;align-items:baseline;gap:10px;font-size:32px;font-weight:800;letter-spacing:-2px}.brand .mark{color:var(--blue)}.brand small{font-size:10px;font-weight:750;letter-spacing:1.5px;color:#6b7280;text-transform:uppercase}
+    .brand{align-items:center}.brand img{display:block;height:48px;width:auto}
+    .header-link{font-size:13px;font-weight:650;color:#475569}.header-link:hover,.footer-links a:hover{color:var(--blue)}
+    .hero{padding:112px 0 105px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-160px;top:15px;width:550px;height:550px;background:radial-gradient(circle,#eaf2ff 0,rgba(234,242,255,0) 70%);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:850px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--blue)}
+    h1{font-size:clamp(48px,6.6vw,88px);letter-spacing:-.065em;line-height:1.05;font-weight:760;margin:28px 0 30px}h1 span{color:var(--blue)}.intro{font-size:clamp(18px,2vw,22px);line-height:1.65;color:var(--muted);max-width:720px;margin:0 0 38px}
+    .actions{display:flex;align-items:center;flex-wrap:wrap;gap:25px}.button{display:inline-flex;align-items:center;gap:16px;background:var(--blue);color:#fff;padding:17px 24px;border-radius:8px;font-size:14px;font-weight:750;transition:background .2s,transform .2s}.button:hover{background:#174fc7;transform:translateY(-2px)}.subtle-link{font-size:14px;font-weight:700}.subtle-link:hover{color:var(--blue)}
+    .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}.strip .wrap{display:flex;align-items:center;gap:20px;padding:22px 0}.strip strong{font-size:12px;letter-spacing:1px;text-transform:uppercase}.strip p{margin:0;font-size:14px;color:var(--muted);line-height:1.5}
+    .section{padding:90px 0}.section-heading{max-width:690px;margin-bottom:42px}.kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue)}h2{font-size:clamp(32px,4vw,49px);letter-spacing:-.05em;line-height:1.15;margin:14px 0 16px}.section-heading p{font-size:17px;line-height:1.7;color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);padding:32px;border-radius:14px;background:#fff;min-height:230px}.symbol{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#edf4ff;color:var(--blue);margin-bottom:27px}.symbol svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card h3{font-size:19px;letter-spacing:-.025em;margin:0 0 12px}.card p{font-size:15px;line-height:1.65;color:var(--muted);margin:0}
+    .info{background:var(--soft);padding:72px 0}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.info h2{margin-top:0}.info p{color:var(--muted);font-size:16px;line-height:1.75}.info a{font-weight:700;color:var(--blue)}.identity{padding:28px 30px;background:white;border:1px solid var(--line);border-radius:12px}.identity .label{font-size:11px;letter-spacing:1.4px;color:#64748b;text-transform:uppercase;font-weight:800;margin-bottom:12px}.identity strong{font-size:23px;letter-spacing:-.04em}.identity p{margin:10px 0 0;font-size:14px}
+    footer{padding:32px 0;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}footer p{color:#6b7280;font-size:12px;margin:0;line-height:1.6}.footer-links{display:flex;gap:24px;flex-wrap:wrap}.footer-links a{color:#475569;font-size:12px;font-weight:650}
+    @media(max-width:760px){header{height:76px}.brand{font-size:28px}.brand small{font-size:8px}.hero{padding:76px 0 80px}.cards{grid-template-columns:1fr}.card{min-height:unset}.section{padding:65px 0}.info-grid{grid-template-columns:1fr;gap:22px}.info{padding:60px 0}.strip .wrap{align-items:flex-start;flex-direction:column;gap:7px}footer .wrap{flex-direction:column;align-items:flex-start}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a class="brand" href="https://fibodo.com/" aria-label="Fibodo corporate website"><img src="fibodo-logo.svg" alt="Fibodo" width="160" height="60"><small>Business software</small></a><a class="header-link" href="https://fibodo.com/">Visit fibodo.com ↗</a></div></header>
+  <main>
+    <section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">Find · Book · Do</div><h1>Making wellbeing <span>more accessible.</span></h1><p class="intro">FindBookDo is part of the Fibodo digital service ecosystem, helping organisations connect people with health, fitness and wellbeing activities through technology designed for discovery, booking and participation.</p><div class="actions"><a class="button" href="https://fibodo.com/">Explore Fibodo <span aria-hidden="true">↗</span></a><a class="subtle-link" href="#about">About this service ↓</a></div></div></div></section>
+    <div class="strip"><div class="wrap"><strong>Part of the Fibodo ecosystem</strong><p>A business technology service supporting access to activities and experiences.</p></div></div>
+    <section class="section" id="about"><div class="wrap"><div class="section-heading"><div class="kicker">What the technology supports</div><h2>Connecting people with opportunities to participate.</h2><p>Fibodo provides digital tools that help businesses and organisations make services easier to find, access and manage.</p></div><div class="cards">
+      <article class="card"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><h3>Discover services</h3><p>Make relevant fitness, wellbeing and activity services easier for people to find.</p></article>
+      <article class="card"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 15l2 2 5-5"/></svg></div><h3>Book activities</h3><p>Support digital booking journeys and access to services through connected platforms.</p></article>
+      <article class="card"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20v-7M10 20V9M16 20V4M22 20v-11"/><path d="M2 20h20"/></svg></div><h3>Enable participation</h3><p>Help organisations deliver and manage programmes that encourage activity and engagement.</p></article>
+    </div></div></section>
+    <section class="info"><div class="wrap info-grid"><div><div class="kicker">Business identity</div><h2>Powered by Fibodo.</h2><p>FindBookDo is associated with Fibodo's digital business services. To learn more about the company, its software and the organisations it supports, visit the official Fibodo website.</p><p><a href="https://fibodo.com/">Discover Fibodo ↗</a></p></div><div class="identity"><div class="label">Official corporate website</div><strong>fibodo.com</strong><p>Business information, products and contact details are available through Fibodo's corporate website.</p></div></div></section>
+  </main>
+  <footer><div class="wrap"><p>FindBookDo · Part of the Fibodo digital service ecosystem.<br>For company information and enquiries, please visit fibodo.com.</p><nav class="footer-links" aria-label="Footer links"><a href="https://fibodo.com/">Corporate website ↗</a><a href="https://fibodo.com/">Contact Fibodo ↗</a></nav></div></footer>
+</body>
+</html>
